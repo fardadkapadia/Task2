@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Space1</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+      body {
+          background-image: url('https://wallpaperaccess.com/full/1745055.jpg');
+          background-size: cover;
+          color: white;
+          font-family: 'Times New Roman', Times, serif;
+      }
+
+      /* 2. Page Header */
+      header {
+          text-align: center;
+          padding-left: 50px;
+          background-color: rgba(0, 0, 0, 0.5);
+      }
+
+      
+      h1 {
+          font-size: 50px;
+          margin: 0;
+          color: rgb(0, 195, 255);
+      }
+
+      
+      header p {
+          font-size: 20px;
+          letter-spacing: 2px;
+      }
+      /* Using flexbox in all so we can get the required layout*/
+      .all {
+          display: flex;
+          justify-content: space-around;/* lets each block be equally spaced*/
+          padding: 50px;
+          flex-wrap: wrap;/*lets u shift to new row when u mniimize*/
+      }
+
+      
+      .box {
+          background: rgba(255, 255, 255, 0.1);
+          border: 2px solid ;
+          border-color: rgb(185, 185, 185);
+          border-radius: 10px;
+          width: 280px;
+          padding: 20px;
+          margin: 9px;
+          text-align: center;
+      }
+
+      .box img {
+          width: 100%;
+          height: 185px;
+          border-radius: 5px;
+      }
+
+      h2 {
+          color: rgb(47, 152, 213);
+          margin-bottom: 8px;
+      }
+
+      .box p {
+          height: 60px;
+          margin-bottom: 10px;
+      }
+
+      /* 10. Button Styling */
+      .about {
+          display: inline-block;
+          margin-top: 10px;
+          padding: 12px 24px;
+          background-color: rgb(211, 118, 42);
+          color: white;
+          text-decoration: none;/*to remove underline*/
+          border-radius: 25px;
+          font-weight: bold;
+      }
+
+      .about:hover {
+          background-color: rgb(217, 98, 0);
+      }
+
+      footer {
+          padding: 40px;
+          text-align: center;
+          background-color: rgba(0, 0, 0, 0.7);
+      }
+
+      footer p {
+          color: gray;
+          margin: 0;
+          font-size: 18px;
+      }
+    </style>
+</head>
+<body>
+  
+
+    <header>
+        <h1>Space explorer</h1>
+        <p>Your gateway to the universe</p>
+    </header>
+
+    <div class="all">
+        <div class="box">
+            <img src="https://cdn.mos.cms.futurecdn.net/MHevYwRjCBvBaCPAFW2svZ-1920-80.jpg">
+            <h2>Stars</h2>
+            <p>A star is any massive self-luminous celestial body of gas that shines by radiation derived from its internal energy sources. </p>
+            <a href="https://science.nasa.gov/astrophysics/focus-areas/how-do-stars-form-and-evolve" class="about">About stars</a>
+        </div>
+
+        <div class="box">
+            <img src="https://i.natgeofe.com/k/082b37d7-d83c-4033-886e-b081fa4fa0f2/moon_2x1.jpg">
+            <h2>Moon</h2>
+            <p>The Moon is the only natural satellite of Earth. It orbits around Earth at an average distance of 384,399 kilometres</p>
+            <a href="https://moon.nasa.gov/" class="about">About the moon</a>
+        </div>
+
+        <div class="box">
+            <img src="https://thekidshouldseethis.com/wp-content/uploads/2014/04/769.jpg" >
+            <h2>Sun</h2>
+            <p>Sun is a luminous celestial body around which planets revolve, from which they receive heat and light.</p>
+            <a href="https://science.nasa.gov/sun" class="about">About the sun</a>
+        </div>
+
+        <div class="box">
+            <img src="https://static.vecteezy.com/system/resources/previews/012/651/670/non_2x/realistic-3d-planets-of-the-solar-system-on-the-background-of-the-starry-sky-poster-for-schools-astronomy-classes-vector.jpg" >
+            <h2>Planets</h2>
+            <p>Planet, broadly, any relatively large natural body that revolves in an orbit around the Sun or around some other star </p>
+            <a href="https://science.nasa.gov/solar-system/planets" class="about">About planets</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>Discovery Awaits Beyond the Stars</p>
+    </footer>
+
+</body>
+</html>
